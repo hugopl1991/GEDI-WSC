@@ -1,0 +1,12 @@
+services:
+  gedi_wsci:
+    build:
+      context: .
+      dockerfile: .devcontainer/Dockerfile
+    image: gedi_wsci
+    volumes:
+      - ./:/workspace
+    working_dir: /workspace
+    stdin_open: true
+    tty: true
+    command: bash
